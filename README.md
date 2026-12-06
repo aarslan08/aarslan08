@@ -1,14 +1,32 @@
-# Mehmet Alp Arslan
+![Mehmet Alp Arslan — Swift apps for iOS and macOS](assets/profile-banner.png)
 
-**iOS and macOS developer · Econometrics student**
+I’m an econometrics student and app developer. I’m currently building **BudgetWise** and working on ways to make budgeting and expense tracking easier to use every day.
 
-I build apps in Swift that help people manage everyday tasks. I’m currently working on BudgetWise, with a focus on making budgeting and expense tracking easier.
+## Selected apps
 
-## Selected projects
-
-| Project | What it does | |
-| --- | --- | --- |
-| **BudgetWise** | Create a budget, track spending, and set savings goals. | [App Store](https://apps.apple.com/tr/app/budgetwise-budget-planner/id6795880777) |
-| **DoseTrack** | Organize your medication schedule and log doses. | [App Store](https://apps.apple.com/tr/app/dosetrack-medicine-tracker/id6761679214?l=tr) |
-| **MoodFlow** | Track your daily mood and spot patterns over time. | [App Store](https://apps.apple.com/tr/app/moodflow-daily-mood/id6780225940?l=tr) |
-| **DevCleaner** | Find and clear Xcode and other developer caches on macOS. | macOS |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>BudgetWise</h3>
+      <p>Set a budget, track spending, and work toward savings goals.</p>
+      <a href="https://apps.apple.com/tr/app/budgetwise-budget-planner/id6795880777">View on the App Store</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>DoseTrack</h3>
+      <p>Keep medication schedules and dose history in one place.</p>
+      <a href="https://apps.apple.com/tr/app/dosetrack-medicine-tracker/id6761679214?l=tr">View on the App Store</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>MoodFlow</h3>
+      <p>Log your mood and see how it changes over time.</p>
+      <a href="https://apps.apple.com/tr/app/moodflow-daily-mood/id6780225940?l=tr">View on the App Store</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>DevCleaner</h3>
+      <p>Free up space on your Mac by finding and clearing developer caches.</p>
+      <em>macOS utility</em>
+    </td>
+  </tr>
+</table>
