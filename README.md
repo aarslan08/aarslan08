@@ -1,4 +1,7 @@
-![Mehmet Alp Arslan — Swift apps for iOS and macOS](assets/profile-banner.png)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/aarslan08/aarslan08/main/assets/profile-banner.png">
+  <img src="assets/profile-banner-animated.gif" alt="Mehmet Alp Arslan — Swift apps for iOS and macOS" width="960">
+</picture>
 
 I’m an econometrics student and app developer. I’m currently building **BudgetWise** and working on ways to make budgeting and expense tracking easier to use every day.
 
